@@ -1,0 +1,25 @@
+schema_version = "1.4"
+artifacts = ["/workspace/output/output.mp4"]
+
+[task]
+name = "terminal-bench/phone-ad-screen-replacement"
+version = "0.1.0"
+description = "Composite a supplied phone ad into the display in an office shot."
+keywords = ["video-editing", "compositing", "screen-replacement", "commercial"]
+
+[metadata]
+collection = "commercial"
+category = "video-editing"
+
+[environment]
+workdir = "/workspace"
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+build_timeout_sec = 600.0
+
+[verifier]
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 7200.0

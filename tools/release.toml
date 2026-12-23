@@ -1,0 +1,64 @@
+# Hand-maintained release metadata for TuChong-Terminal-Bench.
+#
+# This is the only hand-written input to tools/build_release.py. Everything that can
+# be derived — file hashes, tree digests, verifier check counts, image IDs, Oracle/NOP
+# results, matrix totals, release asset sizes — is computed by the tooling and read
+# back from evidence files under docs/validation/. Do not paste numbers here.
+
+[release]
+version = "1.0.0"
+dataset = "tuchong-ai/tuchong-terminal-bench"
+title = "TuChong-Terminal-Bench v1.0.0 Public Release"
+description = "Public release of TuChong-Terminal-Bench: three independently runnable, verifier-checked terminal-agent tasks (CAD reconstruction from an engineering drawing, promotional long-image layout composition, and green-screen video compositing) as Harbor-native task packages with pinned Docker environments, deterministic verifiers, and Oracle/NOP reference runs."
+image_org = "tuchong-terminal-bench"
+image_archive = "images/TuChong-Terminal-Bench-v1.0.0-images-arm64.tar.zst"
+oneshot_archive = "TuChong-Terminal-Bench-v1.0.0.tar.zst"
+harbor_version_tested = "0.31.0"
+python_min = "3.11"
+architecture = "linux/arm64"
+license = "TuChong-Terminal-Bench 1.0 Public Dataset License (non-commercial academic research/evaluation; commercial use by written license)"
+license_path = "LICENSE"
+contact = "zhangjinpeng@mail.tuchong.com"
+keywords = ["terminal-agent", "benchmark", "dataset", "harbor", "cad", "graphic-design", "video-editing"]
+
+[trajectories]
+included = false
+note = "This release contains no agent trajectories. solution/solve.sh in each task is a programmatic Oracle reference solution, not an agent rollout."
+
+# Per-task display metadata. `id` is the task directory name under harbor/tasks/.
+# validation evidence is NOT listed here; build_release.py reads it from docs/validation/.
+[[tasks]]
+id = "cad-model"
+name_en = "Angled Pull Handle Reconstruction"
+name_zh = "角形拉手三维重建"
+category = "cad-modeling"
+task_type = "cad-reconstruction-from-drawing"
+instruction_language = "en"
+summary_en = "Reconstruct the P1CA-10-48 angled pull handle as one closed solid from an engineering drawing (Ø10 mm bar, 48 mm mounting pitch, R15 bends, 60° legs, blind M5 pilot bores) and export it as a STEP file to /app/out.step in any rigid placement."
+summary_zh = "根据工程图纸重建 P1CA-10-48 角形拉手，输出单一封闭实体的 STEP 文件到 /app/out.step（Ø10 mm 圆杆、48 mm 安装孔距、R15 弯曲半径、60° 倾斜腿、盲孔 M5 底孔），任意刚体放置与朝向均可。"
+verifier_en = "7 checks against the reference STEP solid shipped with the verifier: one valid closed solid; volume, surface area and three principal moments within 0.5 %; pose-independent surface and bore probe matching (0.20 mm offset)."
+verifier_zh = "对照验证器自带的参考 STEP 实体做 7 项检查：单一有效封闭实体；体积、表面积与三个主惯性矩在 0.5% 以内；与放置姿态无关的表面与孔内探针匹配（0.20 mm 偏移）。"
+
+[[tasks]]
+id = "618-beauty"
+name_en = "618 Beauty Promo Long-Image Layout"
+name_zh = "618 年中美妆大促长图排版"
+category = "graphic-design"
+task_type = "layout-composition"
+instruction_language = "zh"
+summary_en = "Compose an 800×1600 px vertical promotion long image for the 618 mid-year beauty sale as a scene JSON: all 19 required elements exactly once (title, subtitle, hero image, reservation call-to-action, three coupons, three products with names and prices), each above its minimum size, with coupon value–threshold and product image–name–price proximity constraints."
+summary_zh = "以场景 JSON 排版一张 800×1600 px 的 618 年中美妆大促竖版长图：19 项必需内容各出现一次（主标题、副标题、主视觉、预定入口、三张优惠券、三款商品的图/名/价），均不低于最低尺寸，并满足券面额—门槛、商品图—名—价的邻近配对约束。"
+verifier_en = "28 checks: 19 required-element checks (visible ratio, visible pixel area, minimum height, exactly one occurrence each) and 9 nearest-anchor pairing-distance checks; reward 1.0 iff all pass. An optional LLM visual judge exists in the task but is off by default and is not part of the reward."
+verifier_zh = "28 项检查：19 项必需内容检查（露出比例、露出面积、最低高度、各仅出现一次）与 9 项最近锚点配对距离检查，全部通过得 1.0。任务内置的可选 LLM 视觉评审默认关闭，不计入奖励。"
+
+[[tasks]]
+id = "phone-ad-screen-replacement"
+name_en = "Phone Ad Screen Replacement"
+name_zh = "手机广告换屏合成"
+category = "video-editing"
+task_type = "video-compositing"
+instruction_language = "zh"
+summary_en = "Composite the supplied phone ad into the green-screen monitor of an office shot with per-frame perspective tracking, remove the green screen and tracking markers, keep the original framing and scene, carry the ad's synchronized original audio, and deliver a 4096×2160 H.264/AAC MP4 of 9.05–9.25 s."
+summary_zh = "把给定的手机广告逐帧透视跟踪合成到办公室镜头的绿幕显示器内，去掉绿幕与跟踪标记，保留原构图与场景，使用广告的同步原声，交付 4096×2160 的 H.264/AAC MP4，时长 9.05–9.25 秒。"
+verifier_en = "11 checks in three layers — delivery (container, video spec, audio spec, duration), content (decodable, continuous picture) and brief (green screen replaced, original scene preserved, ad in screen in order, original ad audio); reward 1.0 iff all pass."
+verifier_zh = "三个层次共 11 项检查——交付（容器、视频规格、音频规格、时长）、内容（可解码、画面连续）与需求（绿幕已替换、原场景保持、广告按序在屏幕内、广告原声），全部通过得 1.0。"

@@ -1,0 +1,23 @@
+# TuChong-Terminal-Bench v1.0.0 public dataset manifest
+# Task digest = sha256 over sorted (relative_path + "\0" + file_sha256 + "\n") entries,
+# the same file selection as Harbor's package content hash.
+[dataset]
+name = "tuchong-ai/tuchong-terminal-bench"
+version = "1.0.0"
+description = "Public release of TuChong-Terminal-Bench: three independently runnable, verifier-checked terminal-agent tasks (CAD reconstruction from an engineering drawing, promotional long-image layout composition, and green-screen video compositing) as Harbor-native task packages with pinned Docker environments, deterministic verifiers, and Oracle/NOP reference runs."
+keywords = [ "terminal-agent", "benchmark", "dataset", "harbor", "cad", "graphic-design", "video-editing",]
+
+[[dataset.authors]]
+name = "Tuchong AI Lab"
+
+[[tasks]]
+name = "terminal-bench/p1ca-10-48"
+digest = "sha256:503daf16aade6a08184b6b7ced2249c34e417b66be8189e5e59011aa53c6f806"
+
+[[tasks]]
+name = "terminal-bench/618-beauty"
+digest = "sha256:d63c27ab92d87df921868e1649101400d93e29bdc89e52c7883c994324cef4b2"
+
+[[tasks]]
+name = "terminal-bench/phone-ad-screen-replacement"
+digest = "sha256:0aad0f7e9e31257a6ba200da40efe24d824ee369118671ac288345f8eb7fd018"

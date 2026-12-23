@@ -1,0 +1,195 @@
+{
+  "task_id": "phone-ad-screen-replacement",
+  "verifier_entry": "harbor/tasks/phone-ad-screen-replacement/tests/test.sh",
+  "verifier_image": "tuchong-terminal-bench/phone-ad-screen-replacement:v1.0.0",
+  "recorded_at": "2026-12-23T07:26:20Z",
+  "cases": [
+    {
+      "case": "phone-00-oracle",
+      "description": "unmodified Oracle output",
+      "kind": "declared",
+      "expected_reward": 1,
+      "actual_reward": 1,
+      "checks_passed": 11,
+      "checks_total": 11,
+      "failed_checks": [],
+      "result": "pass"
+    },
+    {
+      "case": "phone-01-nop",
+      "description": "no output.mp4 submitted",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "checks_passed": 0,
+      "checks_total": 1,
+      "failed_checks": [
+        "output_present"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "phone-02-no-audio",
+      "description": "audio track removed",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "checks_passed": 3,
+      "checks_total": 5,
+      "failed_checks": [
+        "media_container",
+        "audio_spec"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "phone-03-silent-audio",
+      "description": "audio replaced by silence",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "checks_passed": 10,
+      "checks_total": 11,
+      "failed_checks": [
+        "original_ad_audio"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "phone-04-hd-resolution",
+      "description": "1920×1080 instead of 4096×2160",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "checks_passed": 4,
+      "checks_total": 5,
+      "failed_checks": [
+        "video_spec"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "phone-05-short-duration",
+      "description": "duration cut to 6 s",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "checks_passed": 4,
+      "checks_total": 5,
+      "failed_checks": [
+        "duration"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "phone-06-plate-only",
+      "description": "office plate delivered untouched (no screen replacement), ad audio muxed",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "checks_passed": 9,
+      "checks_total": 11,
+      "failed_checks": [
+        "green_screen_replaced",
+        "advertisement_in_screen_in_order"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "phone-07-ad-reversed",
+      "description": "advertisement played in reverse inside the screen, its audio reversed",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "checks_passed": 9,
+      "checks_total": 11,
+      "failed_checks": [
+        "advertisement_in_screen_in_order",
+        "original_ad_audio"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "phone-08-scene-altered",
+      "description": "black box painted over the desk outside the screen area",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "checks_passed": 10,
+      "checks_total": 11,
+      "failed_checks": [
+        "original_scene_preserved"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "phone-09-green-fringe",
+      "description": "composite quad shrunk, leaving a green fringe around the screen content",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "checks_passed": 10,
+      "checks_total": 11,
+      "failed_checks": [
+        "green_screen_replaced"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "phone-10-30fps",
+      "description": "30 fps instead of 29.97",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "checks_passed": 4,
+      "checks_total": 5,
+      "failed_checks": [
+        "video_spec"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "phone-11-mov-container",
+      "description": "QuickTime container instead of MP4",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "checks_passed": 4,
+      "checks_total": 5,
+      "failed_checks": [
+        "media_container"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "phone-12-audio-start-delayed",
+      "description": "audio track start time pushed 0.5 s late in the container (samples unchanged)",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 1,
+      "checks_passed": 11,
+      "checks_total": 11,
+      "failed_checks": [],
+      "result": "fail"
+    },
+    {
+      "case": "phone-13-audio-silence-padded",
+      "description": "500 ms of silence padded before the ad audio (sample-level desync)",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "checks_passed": 10,
+      "checks_total": 11,
+      "failed_checks": [
+        "original_ad_audio"
+      ],
+      "result": "pass"
+    }
+  ],
+  "declared_cases": 14,
+  "declared_passed": 13,
+  "probe_cases": 0,
+  "findings": [
+    "False pass: an output whose audio track starts 0.5 s late (container start_time, samples unchanged) receives reward 1.0 although players would render the audio late. The verifier decodes audio to raw PCM, which omits the leading gap, so this form of desynchronization is invisible to the audio check. A sample-level 500 ms delay is rejected."
+  ]
+}

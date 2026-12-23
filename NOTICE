@@ -1,0 +1,27 @@
+Tuchong-Terminal-Bench v1.0.0 — Public Release
+================================================
+
+Copyright (c) 2026 Tuchong AI Lab. All rights reserved.
+
+This repository contains the first public release of TuChong-Terminal-Bench:
+three independently runnable, verifier-checked terminal-agent tasks as
+Harbor-native task packages (CAD reconstruction from an engineering drawing,
+promotional long-image layout composition, and green-screen video compositing),
+their Docker environment definitions, Oracle reference solutions, verifiers,
+dataset indexes and digests, validation evidence, and build and verification
+tooling.
+
+The task content, verifiers, environment definitions, indexes, evidence and
+documentation are proprietary works of Tuchong AI Lab licensed under the
+TuChong-Terminal-Bench 1.0 Public Dataset License (see LICENSE).
+
+The task environments are built from public Debian packages and third-party
+open-source libraries. Those components remain under their own licenses. See
+THIRD_PARTY_NOTICES.md for the major components, their license families, and
+the status of the task input media. The Harbor framework is an external
+Apache-2.0 project and is not vendored in this repository.
+
+Runtime verified on linux/arm64 with Harbor 0.31.0 and 0.27.0. Native x86_64 is NOT
+VERIFIED. No difficulty labels are assigned and no difficulty calibration has
+been run. This release contains no agent trajectories. See
+docs/KNOWN_LIMITATIONS.md.

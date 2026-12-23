@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-23T07:19:01Z",
+  "harbor_version": "0.31.0",
+  "architecture": "linux/arm64",
+  "docker_operating_system": "Docker Desktop",
+  "docker_server_version": "29.10.1",
+  "host": {
+    "system": "Darwin",
+    "release": "27.3.0",
+    "machine": "arm64"
+  },
+  "tasks": {
+    "cad-model": {
+      "lint": "pass",
+      "oracle": {
+        "trial_name": "cad-model__rYjXJJY",
+        "reward": 1.0,
+        "checks_passed": 7,
+        "checks_total": 7,
+        "failed_checks": [],
+        "verifier_environment_mode": "separate",
+        "reward_valid": true,
+        "exception_info": null,
+        "environment_setup_sec": 2.15,
+        "agent_execution_sec": 1.077,
+        "verifier_sec": 6.883,
+        "n_trials": 1,
+        "n_errors": 0
+      },
+      "nop": {
+        "trial_name": "cad-model__hk8NX8E",
+        "reward": 0.0,
+        "checks_passed": 0,
+        "checks_total": 1,
+        "failed_checks": [
+          "valid STEP solid"
+        ],
+        "verifier_environment_mode": "separate",
+        "reward_valid": true,
+        "exception_info": null,
+        "environment_setup_sec": 1.738,
+        "agent_execution_sec": 0.004,
+        "verifier_sec": 5.866,
+        "n_trials": 1,
+        "n_errors": 0
+      }
+    },
+    "618-beauty": {
+      "lint": "pass",
+      "oracle": {
+        "trial_name": "618-beauty__WkHQeSS",
+        "reward": 1.0,
+        "checks_passed": 28,
+        "checks_total": 28,
+        "failed_checks": [],
+        "verifier_environment_mode": "separate",
+        "reward_valid": true,
+        "exception_info": null,
+        "environment_setup_sec": 1.923,
+        "agent_execution_sec": 0.239,
+        "verifier_sec": 7.077,
+        "n_trials": 1,
+        "n_errors": 0
+      },
+      "nop": {
+        "trial_name": "618-beauty__CUewRQq",
+        "reward": 0.0,
+        "checks_passed": 0,
+        "checks_total": null,
+        "failed_checks": [],
+        "verifier_environment_mode": "separate",
+        "reward_valid": true,
+        "exception_info": null,
+        "environment_setup_sec": 2.167,
+        "agent_execution_sec": 0.009,
+        "verifier_sec": 6.219,
+        "note": "scene.json is missing or unreadable",
+        "n_trials": 1,
+        "n_errors": 0
+      }
+    },
+    "phone-ad-screen-replacement": {
+      "lint": "pass",
+      "oracle": {
+        "trial_name": "phone-ad-screen-replacement__PGMaZPu",
+        "reward": 1.0,
+        "checks_passed": 11,
+        "checks_total": 11,
+        "failed_checks": [],
+        "verifier_environment_mode": "separate",
+        "reward_valid": true,
+        "exception_info": null,
+        "environment_setup_sec": 2.085,
+        "agent_execution_sec": 16.109,
+        "verifier_sec": 16.735,
+        "n_trials": 1,
+        "n_errors": 0
+      },
+      "nop": {
+        "trial_name": "phone-ad-screen-replacement__CvJRENf",
+        "reward": 0.0,
+        "checks_passed": 0,
+        "checks_total": 1,
+        "failed_checks": [
+          "output_present"
+        ],
+        "verifier_environment_mode": "separate",
+        "reward_valid": true,
+        "exception_info": null,
+        "environment_setup_sec": 1.916,
+        "agent_execution_sec": 0.004,
+        "verifier_sec": 6.832,
+        "n_trials": 1,
+        "n_errors": 0
+      }
+    }
+  }
+}

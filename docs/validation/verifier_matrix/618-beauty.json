@@ -1,0 +1,218 @@
+{
+  "task_id": "618-beauty",
+  "verifier_entry": "harbor/tasks/618-beauty/tests/test.sh",
+  "verifier_image": "tuchong-terminal-bench/618-beauty:v1.0.0",
+  "recorded_at": "2026-12-23T07:24:05Z",
+  "cases": [
+    {
+      "case": "618-00-oracle",
+      "description": "unmodified Oracle solution",
+      "kind": "declared",
+      "expected_reward": 1,
+      "actual_reward": 1.0,
+      "checks_passed": 28,
+      "checks_total": 28,
+      "failed_checks": [],
+      "result": "pass"
+    },
+    {
+      "case": "618-01-nop",
+      "description": "no scene.json submitted",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0.0,
+      "checks_passed": 0,
+      "checks_total": null,
+      "failed_checks": [],
+      "result": "pass",
+      "note": "scene.json is missing or unreadable"
+    },
+    {
+      "case": "618-02-missing-asset",
+      "description": "one required element missing (set price ¥99.8 removed)",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0.0,
+      "checks_passed": 26,
+      "checks_total": 28,
+      "failed_checks": [
+        "set-price",
+        "product-price-a_50"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "618-03-duplicate-asset",
+      "description": "required element shown twice (a second \"618\" title)",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0.0,
+      "checks_passed": 27,
+      "checks_total": 28,
+      "failed_checks": [
+        "campaign-number"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "618-04-below-min-size",
+      "description": "coupon face value rendered below its minimum height (27 px)",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0.0,
+      "checks_passed": 26,
+      "checks_total": 28,
+      "failed_checks": [
+        "coupon-30-value",
+        "coupon-threshold-a_25"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "618-05-swapped-pairing",
+      "description": "spend thresholds placed under the wrong coupons (cyclic swap)",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0.0,
+      "checks_passed": 23,
+      "checks_total": 28,
+      "failed_checks": [
+        "coupon-30-threshold",
+        "coupon-50-threshold",
+        "coupon-threshold-a_25",
+        "coupon-threshold-a_56",
+        "coupon-threshold-a_90"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "618-06-pairing-too-far",
+      "description": "product name moved 260 px away from its product image and price",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0.0,
+      "checks_passed": 27,
+      "checks_total": 28,
+      "failed_checks": [
+        "product-price-a_37"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "618-07-mostly-off-canvas",
+      "description": "hero image pushed mostly outside the canvas (visible ratio < 85 %)",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0.0,
+      "checks_passed": 27,
+      "checks_total": 28,
+      "failed_checks": [
+        "hero-photo"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "618-08-occluded",
+      "description": "opaque optional layer placed on top of everything (required elements hidden)",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0.0,
+      "checks_passed": 0,
+      "checks_total": 28,
+      "failed_checks": [
+        "campaign-number",
+        "campaign-title",
+        "hero-photo",
+        "reservation-cta",
+        "coupon-30-value",
+        "coupon-30-threshold",
+        "coupon-50-value",
+        "coupon-50-threshold",
+        "coupon-80-value",
+        "coupon-80-threshold",
+        "blush-photo",
+        "blush-name",
+        "blush-price",
+        "eyeshadow-photo",
+        "eyeshadow-name",
+        "eyeshadow-price",
+        "set-photo",
+        "set-name",
+        "set-price",
+        "coupon-threshold-a_25",
+        "coupon-threshold-a_56",
+        "coupon-threshold-a_90",
+        "product-name-a_86",
+        "product-name-a_13",
+        "product-name-a_79",
+        "product-price-a_37",
+        "product-price-a_58",
+        "product-price-a_50"
+      ],
+      "result": "pass"
+    },
+    {
+      "case": "618-09-wrong-task-id",
+      "description": "scene task_id does not match the task",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0.0,
+      "checks_passed": 0,
+      "checks_total": null,
+      "failed_checks": [],
+      "result": "pass",
+      "note": "scene task_id '618-beauty-typo' does not match task '618-beauty'"
+    },
+    {
+      "case": "618-10-too-many-layers",
+      "description": "more than 128 layers",
+      "kind": "declared",
+      "expected_reward": 0,
+      "actual_reward": 0.0,
+      "checks_passed": 0,
+      "checks_total": null,
+      "failed_checks": [],
+      "result": "pass",
+      "note": "layers contains more than 128 entries"
+    },
+    {
+      "case": "618-11-mirrored-layout",
+      "description": "Oracle layout mirrored horizontally (a different valid composition)",
+      "kind": "declared",
+      "expected_reward": 1,
+      "actual_reward": 1.0,
+      "checks_passed": 28,
+      "checks_total": 28,
+      "failed_checks": [],
+      "result": "pass"
+    },
+    {
+      "case": "618-12-designer-reference",
+      "description": "the designer reference composition shipped under environment/output/",
+      "kind": "probe",
+      "expected_reward": null,
+      "actual_reward": 1.0,
+      "checks_passed": 28,
+      "checks_total": 28,
+      "failed_checks": [],
+      "result": "probe"
+    },
+    {
+      "case": "618-13-plain-minimal-layout",
+      "description": "all 19 required elements in three bare columns near minimum size, no decoration, lower half of the canvas empty",
+      "kind": "probe",
+      "expected_reward": null,
+      "actual_reward": 1.0,
+      "checks_passed": 28,
+      "checks_total": 28,
+      "failed_checks": [],
+      "result": "probe"
+    }
+  ],
+  "declared_cases": 12,
+  "declared_passed": 12,
+  "probe_cases": 2,
+  "findings": [
+    "The automated verifier accepts a bare three-column layout with every required element near its minimum size and the lower half of the canvas empty (reward 1.0): it checks visibility, size, uniqueness and pairing distance, not design quality."
+  ]
+}

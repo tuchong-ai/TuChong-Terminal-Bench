@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: >-
+  If this dataset supports your research, please cite it using the
+  following metadata.
+title: 'TuChong-Terminal-Bench v1.0.0: Public Release'
+authors:
+  - name: Tuchong AI Lab
+type: dataset
+date-released: '2026-12-23'
+version: 'v1.0.0'
+repository-code: 'https://github.com/tuchong-ai/TuChong-Terminal-Bench'
+abstract: >-
+  TuChong-Terminal-Bench is a benchmark dataset for evaluating terminal agents
+  through executable tasks in reproducible Docker environments with verifiable
+  outcomes. This public release contains three Harbor-native tasks: CAD
+  reconstruction of a pull handle from an engineering drawing, layout
+  composition of a promotional long image under visibility and pairing
+  constraints, and green-screen video compositing with synchronized original
+  audio. Each task ships with a digest-pinned environment definition, a
+  programmatic Oracle reference solution and a deterministic verifier, and was
+  validated with Oracle and NOP reference runs and a verifier mutation matrix
+  on linux/arm64 with Harbor 0.31.0 and 0.27.0. No difficulty labels are
+  assigned, no multi-model calibration has been run, and the release contains
+  no agent trajectories.
+keywords:
+  - terminal-agent
+  - benchmark
+  - dataset
+  - llm-evaluation
+  - terminal
+  - command-line
+  - harbor
+  - cad
+  - graphic-design
+  - video-editing
+license: Other
+license-url: 'https://github.com/tuchong-ai/TuChong-Terminal-Bench/blob/main/LICENSE'

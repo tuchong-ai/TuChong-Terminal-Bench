@@ -1,0 +1,34 @@
+schema_version = "1.4"
+artifacts = ["/app/output/scene.json"]
+
+[task]
+name = "terminal-bench/618-beauty"
+version = "1.0.0"
+description = "Use the materials to create a poster for the 618 event."
+
+[metadata]
+task_type = "grouped_composition"
+design_format = "poster"
+
+[agent]
+timeout_sec = 600
+
+[environment]
+cpus = 2
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 120
+
+[verifier.environment]
+network_mode = "public"
+cpus = 1
+memory_mb = 2048
+
+[verifier.env]
+L2D_VISUAL_JUDGE = "${L2D_VISUAL_JUDGE:-0}"
+L2D_VISUAL_JUDGE_MODEL = "${L2D_VISUAL_JUDGE_MODEL:-}"
+L2D_VISUAL_JUDGE_MODELS = "${L2D_VISUAL_JUDGE_MODELS:-}"
+L2D_VISUAL_JUDGE_API_KEY = "${L2D_VISUAL_JUDGE_API_KEY:-}"
+L2D_VISUAL_JUDGE_BASE_URL = "${L2D_VISUAL_JUDGE_BASE_URL:-}"

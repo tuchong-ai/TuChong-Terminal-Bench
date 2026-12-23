@@ -1,0 +1,212 @@
+{
+  "assets": [
+    {
+      "id": "a_06",
+      "file": "a_06.png",
+      "kind": "image",
+      "description": "可重复使用的浅色券底",
+      "width": 1248,
+      "height": 704
+    },
+    {
+      "id": "a_12",
+      "file": "a_12.png",
+      "kind": "text",
+      "description": "活动标题后半",
+      "width": 1034,
+      "height": 225,
+      "text": "年中大促！",
+      "language": "zh"
+    },
+    {
+      "id": "a_13",
+      "file": "a_13.png",
+      "kind": "text",
+      "description": "商品名「柔光眼影盘」",
+      "width": 474,
+      "height": 90,
+      "text": "柔光眼影盘",
+      "language": "zh"
+    },
+    {
+      "id": "a_19",
+      "file": "a_19.png",
+      "kind": "text",
+      "description": "优惠券面额 50 元",
+      "width": 482,
+      "height": 217,
+      "text": "¥50",
+      "language": "zh"
+    },
+    {
+      "id": "a_25",
+      "file": "a_25.png",
+      "kind": "text",
+      "description": "30 元优惠券的使用门槛",
+      "width": 489,
+      "height": 91,
+      "text": "满300可用",
+      "language": "zh"
+    },
+    {
+      "id": "a_27",
+      "file": "a_27.png",
+      "kind": "image",
+      "description": "美妆奢享套装商品图，黑金瓶罐",
+      "width": 896,
+      "height": 896
+    },
+    {
+      "id": "a_31",
+      "file": "a_31.png",
+      "kind": "cta",
+      "description": "带蓝色渐变底的预定入口",
+      "width": 2588,
+      "height": 480,
+      "text": "抢先预定 享超值好礼！",
+      "language": "zh"
+    },
+    {
+      "id": "a_33",
+      "file": "a_33.png",
+      "kind": "text",
+      "description": "可选活动副标题",
+      "width": 1164,
+      "height": 276,
+      "text": "美在当夏",
+      "language": "zh"
+    },
+    {
+      "id": "a_37",
+      "file": "a_37.png",
+      "kind": "text",
+      "description": "夏季限定腮红的商品价",
+      "width": 557,
+      "height": 145,
+      "text": "¥39.8",
+      "language": "zh"
+    },
+    {
+      "id": "a_42",
+      "file": "a_42.png",
+      "kind": "image",
+      "description": "夏季限定腮红商品图，银白与浅粉产品",
+      "width": 896,
+      "height": 896
+    },
+    {
+      "id": "a_47",
+      "file": "a_47.png",
+      "kind": "text",
+      "description": "活动标题前半",
+      "width": 1150,
+      "height": 460,
+      "text": "618",
+      "language": "zh"
+    },
+    {
+      "id": "a_50",
+      "file": "a_50.png",
+      "kind": "text",
+      "description": "美妆奢享套装的商品价",
+      "width": 557,
+      "height": 145,
+      "text": "¥99.8",
+      "language": "zh"
+    },
+    {
+      "id": "a_56",
+      "file": "a_56.png",
+      "kind": "text",
+      "description": "50 元优惠券的使用门槛",
+      "width": 487,
+      "height": 91,
+      "text": "满500可用",
+      "language": "zh"
+    },
+    {
+      "id": "a_58",
+      "file": "a_58.png",
+      "kind": "text",
+      "description": "柔光眼影盘的商品价",
+      "width": 554,
+      "height": 145,
+      "text": "¥59.8",
+      "language": "zh"
+    },
+    {
+      "id": "a_64",
+      "file": "a_64.png",
+      "kind": "text",
+      "description": "优惠券面额 80 元",
+      "width": 480,
+      "height": 217,
+      "text": "¥80",
+      "language": "zh"
+    },
+    {
+      "id": "a_68",
+      "file": "a_68.png",
+      "kind": "image",
+      "description": "柔光眼影盘商品图，带紫瓶和珊瑚粉包装",
+      "width": 896,
+      "height": 896
+    },
+    {
+      "id": "a_74",
+      "file": "a_74.png",
+      "kind": "text",
+      "description": "优惠券面额 30 元",
+      "width": 471,
+      "height": 217,
+      "text": "¥30",
+      "language": "zh"
+    },
+    {
+      "id": "a_79",
+      "file": "a_79.png",
+      "kind": "text",
+      "description": "商品名「美妆奢享套装」",
+      "width": 570,
+      "height": 91,
+      "text": "美妆奢享套装",
+      "language": "zh"
+    },
+    {
+      "id": "a_83",
+      "file": "a_83.png",
+      "kind": "image",
+      "description": "活动主图，粉色背景上的敞开眼影盒与腮红盘",
+      "width": 2784,
+      "height": 2000
+    },
+    {
+      "id": "a_86",
+      "file": "a_86.png",
+      "kind": "text",
+      "description": "商品名「夏季限定腮红」",
+      "width": 570,
+      "height": 90,
+      "text": "夏季限定腮红",
+      "language": "zh"
+    },
+    {
+      "id": "a_90",
+      "file": "a_90.png",
+      "kind": "text",
+      "description": "80 元优惠券的使用门槛",
+      "width": 489,
+      "height": 91,
+      "text": "满800可用",
+      "language": "zh"
+    },
+    {
+      "id": "a_97",
+      "file": "a_97.png",
+      "kind": "image",
+      "description": "可重复使用的半透明圆角商品卡底",
+      "width": 1096,
+      "height": 1544
+    }
+  ]
+}

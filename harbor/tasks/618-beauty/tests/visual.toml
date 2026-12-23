@@ -1,0 +1,46 @@
+[judge]
+judge = "openai/gpt-5.6-sol"
+files = ["/app/input/task.json", "/tests/visual_rubric.json", "/logs/verifier/judge_preview.jpg"]
+prompt_template = "visual_prompt.md"
+timeout = 180
+reasoning_effort = "medium"
+samples = 1
+guard = "off"
+
+[[criterion]]
+name = "hierarchy"
+description = "构图与视觉层级。1 分：活动主题和浏览起点难以辨认。3 分：活动和主图可辨，券区、商品区或预定入口仍有注意力冲突。5 分：活动和预定入口容易找到，券区、商品区的浏览顺序自然，组内主次清晰。"
+type = "likert"
+points = 5
+weight = 30
+
+[[criterion]]
+name = "legibility"
+description = "文字可读性。1 分：券门槛或商品价格普遍难以读出。3 分：主要信息可读，个别券门槛、商品名或价格偏小或对比偏弱。5 分：在 800 × 1600 px 整图上即可读清三组券面额和门槛、三组商品名和价格，以及预定文案。"
+type = "likert"
+points = 5
+weight = 25
+
+[[criterion]]
+name = "spatial_relationships"
+description = "空间关系。1 分：区块拥挤、组内对齐不清，或者券面额与门槛、商品图文与价格容易看错。3 分：两个区块基本清楚，个别券或商品的组内间距、对齐和密度影响浏览。5 分：券区内每组面额和门槛、商品区内每组图文和价格清楚相连，组间间距和区块边界易于扫描。"
+type = "likert"
+points = 5
+weight = 20
+
+[[criterion]]
+name = "stylistic_coherence"
+description = "选材与风格一致性。1 分：各区的配色、底形或图像处理明显割裂，削弱美妆促销氛围。3 分：主要配色协调，同类券或商品仍有局部处理不一致。5 分：活动主视觉、预定入口和促销区风格协调，同类卡片与题包配图的尺寸、对齐和底色处理一致。"
+type = "likert"
+points = 5
+weight = 15
+
+[[criterion]]
+name = "communication"
+description = "传播完成度。1 分：难以判断优惠怎么用或从哪里预定。3 分：活动意图清楚，比较优惠或商品仍需来回寻找。5 分：读者能迅速找到预定入口，比较三张券的使用门槛和三款商品的价格。"
+type = "likert"
+points = 5
+weight = 10
+
+[scoring]
+aggregation = "weighted-mean"

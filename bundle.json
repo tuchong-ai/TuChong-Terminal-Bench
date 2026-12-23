@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "name": "TuChong-Terminal-Bench v1.0.0 Public Release",
+  "dataset": "tuchong-ai/tuchong-terminal-bench",
+  "version": "1.0.0",
+  "task_versions": {
+    "cad-model": "1.0.0",
+    "618-beauty": "1.0.0",
+    "phone-ad-screen-replacement": "0.1.0"
+  },
+  "release_tag": "v1.0.0",
+  "created_at": "2026-12-23T08:43:54Z",
+  "description": "Public release of TuChong-Terminal-Bench: three independently runnable, verifier-checked terminal-agent tasks (CAD reconstruction from an engineering drawing, promotional long-image layout composition, and green-screen video compositing) as Harbor-native task packages with pinned Docker environments, deterministic verifiers, and Oracle/NOP reference runs.",
+  "task_count": 3,
+  "selected_task_ids": [
+    "cad-model",
+    "618-beauty",
+    "phone-ad-screen-replacement"
+  ],
+  "categories": [
+    "cad-modeling",
+    "graphic-design",
+    "video-editing"
+  ],
+  "category_counts": {
+    "cad-modeling": 1,
+    "graphic-design": 1,
+    "video-editing": 1
+  },
+  "total_verifier_checks": 46,
+  "formats": {
+    "harbor": {
+      "path": "harbor/",
+      "description": "Harbor-native task packages (task.toml, instruction.md, environment/, solution/, tests/) with dataset manifest and build script"
+    }
+  },
+  "architecture": "linux/arm64",
+  "image_archive": {
+    "path": "images/TuChong-Terminal-Bench-v1.0.0-images-arm64.tar.zst",
+    "sha256": "7d8b5c78253ac498b9c83f94024a2aea06d731ba515315010839bc10d7f83ce7",
+    "size_bytes": 540919104,
+    "platform": "linux/arm64",
+    "format": "zstd-compressed docker save tar",
+    "images": [
+      "tuchong-terminal-bench/cad-model:v1.0.0",
+      "tuchong-terminal-bench/618-beauty:v1.0.0",
+      "tuchong-terminal-bench/phone-ad-screen-replacement:v1.0.0"
+    ],
+    "image_count": 3
+  },
+  "release_assets": {
+    "images/TuChong-Terminal-Bench-v1.0.0-images-arm64.tar.zst": "7d8b5c78253ac498b9c83f94024a2aea06d731ba515315010839bc10d7f83ce7"
+  },
+  "oneshot_archive": {
+    "filename": "TuChong-Terminal-Bench-v1.0.0.tar.zst",
+    "note": "repository at the release tag plus the image archive; SHA-256 is published in the Release notes"
+  },
+  "harbor_version_tested": "0.31.0",
+  "harbor_versions_verified": [
+    "0.27.0",
+    "0.31.0"
+  ],
+  "python_min": "3.11",
+  "reference_runs": {
+    "evidence": "docs/validation/harbor-0.31.0/reference_runs.json",
+    "oracle": {
+      "cad-model": 1.0,
+      "618-beauty": 1.0,
+      "phone-ad-screen-replacement": 1.0
+    },
+    "nop": {
+      "cad-model": 0.0,
+      "618-beauty": 0.0,
+      "phone-ad-screen-replacement": 0.0
+    }
+  },
+  "verifier_matrix": {
+    "evidence": "docs/validation/verifier_matrix/",
+    "declared_cases": 42,
+    "declared_passed": 41,
+    "probes": 2,
+    "findings": {
+      "618-beauty": [
+        "The automated verifier accepts a bare three-column layout with every required element near its minimum size and the lower half of the canvas empty (reward 1.0): it checks visibility, size, uniqueness and pairing distance, not design quality."
+      ],
+      "phone-ad-screen-replacement": [
+        "False pass: an output whose audio track starts 0.5 s late (container start_time, samples unchanged) receives reward 1.0 although players would render the audio late. The verifier decodes audio to raw PCM, which omits the leading gap, so this form of desynchronization is invisible to the audio check. A sample-level 500 ms delay is rejected."
+      ]
+    }
+  },
+  "trajectories": {
+    "included": false,
+    "note": "This release contains no agent trajectories. solution/solve.sh in each task is a programmatic Oracle reference solution, not an agent rollout.",
+    "count": 0
+  },
+  "license": "TuChong-Terminal-Bench 1.0 Public Dataset License (non-commercial academic research/evaluation; commercial use by written license)",
+  "license_path": "LICENSE",
+  "contact": "zhangjinpeng@mail.tuchong.com"
+}

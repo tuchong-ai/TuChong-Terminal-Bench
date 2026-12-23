@@ -1,0 +1,188 @@
+{
+  "requirements": [
+    {
+      "id": "campaign-number",
+      "type": "asset_visible",
+      "asset_id": "a_47",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 4600,
+      "min_height": 70
+    },
+    {
+      "id": "campaign-title",
+      "type": "asset_visible",
+      "asset_id": "a_12",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 1200,
+      "min_height": 35
+    },
+    {
+      "id": "hero-photo",
+      "type": "asset_visible",
+      "asset_id": "a_83",
+      "min_visible_ratio": 0.85,
+      "min_visible_pixels": 76000,
+      "min_height": 270
+    },
+    {
+      "id": "reservation-cta",
+      "type": "asset_visible",
+      "asset_id": "a_31",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 15000,
+      "min_height": 58
+    },
+    {
+      "id": "coupon-30-value",
+      "type": "asset_visible",
+      "asset_id": "a_74",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 450,
+      "min_height": 27
+    },
+    {
+      "id": "coupon-30-threshold",
+      "type": "asset_visible",
+      "asset_id": "a_25",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 245,
+      "min_height": 18
+    },
+    {
+      "id": "coupon-50-value",
+      "type": "asset_visible",
+      "asset_id": "a_19",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 450,
+      "min_height": 27
+    },
+    {
+      "id": "coupon-50-threshold",
+      "type": "asset_visible",
+      "asset_id": "a_56",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 245,
+      "min_height": 18
+    },
+    {
+      "id": "coupon-80-value",
+      "type": "asset_visible",
+      "asset_id": "a_64",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 450,
+      "min_height": 27
+    },
+    {
+      "id": "coupon-80-threshold",
+      "type": "asset_visible",
+      "asset_id": "a_90",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 245,
+      "min_height": 18
+    },
+    {
+      "id": "blush-photo",
+      "type": "asset_visible",
+      "asset_id": "a_42",
+      "min_visible_ratio": 0.9,
+      "min_visible_pixels": 14000,
+      "min_height": 125
+    },
+    {
+      "id": "blush-name",
+      "type": "asset_visible",
+      "asset_id": "a_86",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 250,
+      "min_height": 19
+    },
+    {
+      "id": "blush-price",
+      "type": "asset_visible",
+      "asset_id": "a_37",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 535,
+      "min_height": 24
+    },
+    {
+      "id": "eyeshadow-photo",
+      "type": "asset_visible",
+      "asset_id": "a_68",
+      "min_visible_ratio": 0.9,
+      "min_visible_pixels": 14000,
+      "min_height": 125
+    },
+    {
+      "id": "eyeshadow-name",
+      "type": "asset_visible",
+      "asset_id": "a_13",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 250,
+      "min_height": 19
+    },
+    {
+      "id": "eyeshadow-price",
+      "type": "asset_visible",
+      "asset_id": "a_58",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 535,
+      "min_height": 24
+    },
+    {
+      "id": "set-photo",
+      "type": "asset_visible",
+      "asset_id": "a_27",
+      "min_visible_ratio": 0.9,
+      "min_visible_pixels": 14000,
+      "min_height": 125
+    },
+    {
+      "id": "set-name",
+      "type": "asset_visible",
+      "asset_id": "a_79",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 250,
+      "min_height": 19
+    },
+    {
+      "id": "set-price",
+      "type": "asset_visible",
+      "asset_id": "a_50",
+      "min_visible_ratio": 0.96,
+      "min_visible_pixels": 535,
+      "min_height": 24
+    }
+  ],
+  "pairings": [
+    {
+      "id": "coupon-threshold",
+      "max_gap": 90,
+      "min_gap_margin": 8,
+      "links": {
+        "a_25": "a_74",
+        "a_56": "a_19",
+        "a_90": "a_64"
+      }
+    },
+    {
+      "id": "product-name",
+      "max_gap": 140,
+      "min_gap_margin": 8,
+      "links": {
+        "a_86": "a_42",
+        "a_13": "a_68",
+        "a_79": "a_27"
+      }
+    },
+    {
+      "id": "product-price",
+      "max_gap": 90,
+      "min_gap_margin": 8,
+      "links": {
+        "a_37": "a_86",
+        "a_58": "a_13",
+        "a_50": "a_79"
+      }
+    }
+  ]
+}

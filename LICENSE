@@ -1,0 +1,104 @@
+TuChong-Terminal-Bench 1.0 — Public Dataset License
+Copyright (c) 2026 Tuchong AI Lab (图虫)
+
+1. Scope
+
+   This License governs the public materials distributed in this repository
+   at tag v1.0.0 ("Demo Data") that are authored by Tuchong AI Lab: task
+   instructions, task specifications, environment definitions, task input
+   media, solution scripts, verifier programs and their configuration,
+   sample indexes, metadata, validation evidence, documentation, and the
+   build and verification tooling.
+
+   It does not govern third-party software, third-party assets, or container
+   images built from third-party packages, which remain subject to their own
+   licenses (see Section 4).
+
+2. Grant for academic research and evaluation
+
+   Subject to the terms of this License, Tuchong AI Lab grants you a
+   non-exclusive, non-transferable, revocable, royalty-free license to access,
+   download, run, and modify the Demo Data solely for non-commercial academic
+   research and evaluation, including evaluating AI agents and models on the
+   demo tasks and publishing results with proper citation.
+
+3. Conditions
+
+   a. Non-commercial use only. Any commercial use — including use in commercial
+      products or services, commercial benchmarking, commercial model
+      training or evaluation, or internal business evaluation — requires a
+      separate written license from Tuchong AI Lab.
+
+   b. No redistribution. Redistribution, re-release, sublicensing, or public
+      mirroring of the Demo Data, in whole or in substantial part, including
+      as a derivative dataset or benchmark service, is not permitted without
+      prior written authorization from Tuchong AI Lab.
+
+   c. Citation. When using the Demo Data to produce published results or
+      derivative research, you must cite TuChong-Terminal-Bench (see
+      CITATION.cff and the README) and include the repository URL.
+
+   d. Notices. You must retain this License, NOTICE, THIRD_PARTY_NOTICES.md,
+      and the copyright/attribution notices in any permitted copies or
+      modifications of the Demo Data.
+
+   e. No endorsement. You may not use the names, logos, or trademarks of
+      Tuchong AI Lab or its affiliates to endorse or promote a derivative work
+      without prior written permission.
+
+4. Third-party components and assets
+
+   a. The task environments build on third-party open-source software (Debian
+      GNU/Linux packages, Python and Python libraries such as OpenCASCADE
+      bindings, Pillow, NumPy, OpenCV and FFmpeg). Those components remain
+      under their own licenses, as summarized in THIRD_PARTY_NOTICES.md.
+      Nothing in this License re-licenses or alters those third-party terms.
+
+   b. Container images built from the Dockerfiles contain third-party
+      packages. Anyone building or redistributing such images must comply with
+      the applicable third-party licenses, including notice and source-offer
+      obligations for GPL and LGPL components (the FFmpeg binaries in this
+      release are built with GPL-licensed components).
+
+   c. The Harbor framework is external Apache-2.0 software obtained from its
+      own repository and is not vendored in this repository. Its license and
+      terms remain unchanged.
+
+   d. The task packages include input media that agents work on (a reference
+      drawing and a reference solid, image and rendered-text assets, and two
+      video clips). They are distributed as part of the Demo Data only for the
+      use granted in Section 2. Tuchong AI Lab claims no ownership of
+      third-party content embodied in them; where an item originates from a
+      third party, that party's rights are unaffected and the item is
+      identified in THIRD_PARTY_NOTICES.md. Part numbers, product names and
+      marks that appear in task media are used only as task content and remain
+      the property of their owners.
+
+5. Full benchmark and larger-scale data
+
+   The full benchmark and any larger-scale dataset, including additional
+   tasks beyond the Demo Data, as well as private evaluation infrastructure
+   and custom dataset services, where available, are not part of the Demo
+   Data and are available only with the prior written authorization of
+   Tuchong AI Lab, under a separate written license. For licensing and
+   commercial inquiries, contact Tuchong AI Lab using the channels listed in
+   README.md.
+
+6. Disclaimer of warranty
+
+   THE DEMO DATA IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NONINFRINGEMENT. IN NO EVENT
+   SHALL TUCHONG AI LAB OR ITS CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES,
+   OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE,
+   ARISING FROM, OUT OF, OR IN CONNECTION WITH THE DEMO DATA OR ITS USE.
+
+7. Termination
+
+   Your rights under this License terminate automatically if you breach any of
+   its terms. Upon termination you must stop using the Demo Data and destroy
+   all copies in your possession or control.
+
+8. Contact
+
+   Licensing and commercial inquiries: see the Contact section of README.md.
